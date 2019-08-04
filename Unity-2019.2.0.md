@@ -1,5 +1,5 @@
 ## Windows x64
-**Offset**: ACA209\
+**Offset**: `ACA209`\
 **Method**: `EditorResources::GetSkinIdx`\
 **Bytes**:
 ```
