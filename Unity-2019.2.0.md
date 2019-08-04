@@ -12,7 +12,7 @@
 ```
 ```
 
-## Windows x64
+## Windows
 **Offset**: `ACA209`\
 **Method**: `EditorResources::GetSkinIdx`\
 **Bytes**:
