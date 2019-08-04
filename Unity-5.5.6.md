@@ -1,6 +1,6 @@
 ## Windows x64
-**Offset**: ``\
-**Method**: ``\
+**Offset**: `?`\
+**Method**: `?`\
 **Bytes**:
 ```
 ```
