@@ -13,11 +13,11 @@
 ```
 
 ## Windows
-**Offset**: `A33B2B`\
+**Offset**: `A33AE9`\
 **Method**: `EditorResources::GetSkinIdx`\
 **Bytes**:
 ```
-| 45 65 0F 07 | E8 2C 1F BA | 03 83 3D 39 | 65 0F 07 FF |
-| 75 B5 E8 FE | B6 D4 01 48 | 8B F0 48 8B | 08 48 8B 69 |
-| 08 48 8B 1D |
+| 11 39 05 84 | 65 0F 07 7F | 36 80 3D 77 | 65 0F 07 00 |
+| 74 15 33 C0 | EB 13 90 49 | FF C0 42 80 | 3C 03 00 0F |
+| 84 84 00 00 |
 ```
